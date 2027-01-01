@@ -40,7 +40,6 @@ jobs:
         id: fa
         with:
           sku: 'flexconsumption'
-          remote-build: true
           app-name: 'hello-cold-start-spring'
           slot-name: 'Production'
           package: '${{ env.PACKAGE_DIRECTORY }}'
