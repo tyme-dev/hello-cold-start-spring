@@ -26,7 +26,7 @@
     <!-- Deployment settings. The app name must be globally unique. -->
     <functionAppName>hello-cold-start</functionAppName>
     <functionResourceGroup>hello-cold-start-rg</functionResourceGroup>
-    <functionAppRegion>eastus</functionAppRegion>
+    <functionAppRegion>eastus2</functionAppRegion>
   </properties>
 
   <dependencies>

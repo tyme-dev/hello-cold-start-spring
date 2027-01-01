@@ -23,7 +23,7 @@ public class HelloFunction {
 
     @FunctionName("hello")
     public HttpResponseMessage hello(
-            @HttpTrigger(name = "req", methods = HttpMethod.GET, authLevel = AuthorizationLevel.ANONYMOUS)
+            @HttpTrigger(name = "req", methods = HttpMethod.GET, authLevel = AuthorizationLevel.FUNCTION)
             HttpRequestMessage<Optional<String>> request) {
 
         return request.createResponseBuilder(HttpStatus.OK)
